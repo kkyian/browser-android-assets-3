@@ -1,0 +1,39 @@
+name: Build and publish static assets
+on:
+  workflow_dispatch:
+    inputs:
+      shard:
+        description: Zero-based shard number from asset-index.json
+        type: number
+        required: true
+        default: 0
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+      - name: Build verified static byte objects
+        env:
+          ASSET_SHARD: ${{ inputs.shard }}
+        run: python build-assets.py --index asset-index.json --source-map source-map.json --shard "$ASSET_SHARD" --output _site --jobs 16 --max-mib 900
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

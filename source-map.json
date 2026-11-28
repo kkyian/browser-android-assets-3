@@ -1,0 +1,10 @@
+{
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/snapshots/1779b7baf2263ed9b05d78ae538c0480.snap": "https://github.com/kkyian/RobloxOnline/releases/download/android-preinstalled-v1/1779b7baf2263ed9b05d78ae538c0480.snap",
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/boot.img": "https://pub-06e88fdd7f374fffb06844d60083f2ae.r2.dev/aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/boot.img",
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/vendor_boot.img": "https://pub-06e88fdd7f374fffb06844d60083f2ae.r2.dev/aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/vendor_boot.img",
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/init_boot.img": "https://pub-06e88fdd7f374fffb06844d60083f2ae.r2.dev/aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/init_boot.img",
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/super.img": "https://pub-06e88fdd7f374fffb06844d60083f2ae.r2.dev/aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/super.img",
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/userdata.img": "https://pub-06e88fdd7f374fffb06844d60083f2ae.r2.dev/aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/userdata.img",
+  "aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/web/disk-head.bin": "https://pub-06e88fdd7f374fffb06844d60083f2ae.r2.dev/aosp/android-15.0.0_r36-BP1A.250505.005.D1-f08b79e/web/disk-head.bin",
+  "roblox/Roblox.apk": "https://github.com/kkyian/RobloxOnline/releases/download/android-preinstalled-v1/Roblox-2.748.1527.apk"
+}
